@@ -188,7 +188,8 @@ h2.big{font-size:clamp(38px,5.4vw,76px);margin-top:14px}
 .mbox{width:min(1000px,100%);max-height:94vh;overflow:auto;background:var(--gr);border-radius:8px;border:1px solid var(--ln);transform:translateY(30px) scale(.97);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 #mod.on .mbox{transform:none}
 .mim{position:relative;aspect-ratio:16/9;background:#000}
-.mim img{width:100%;height:100%;object-fit:cover}
+.mim img{width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.mim{aspect-ratio:4/3}}
 .mim button{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(9,9,9,.6);cursor:pointer;font-size:18px}
 .mim button:hover{background:var(--sk);color:var(--bk)}
 #mp{left:14px}#mn{right:14px}
@@ -324,7 +325,7 @@ h2.big{font-size:clamp(38px,5.4vw,76px);margin-top:14px}
 #perto{padding:clamp(90px,12vw,150px) 0;background:var(--bk)}
 .pt-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
 .pt-im{position:relative;aspect-ratio:4/3.4;border-radius:6px;overflow:hidden;background:var(--gr)}
-.pt-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.pt-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .pt-im img.on{opacity:1;transform:none}
 .pt-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln)}
 .pt-list li{border-bottom:1px solid var(--ln)}
@@ -407,6 +408,13 @@ h2.big{font-size:clamp(38px,5.4vw,76px);margin-top:14px}
 .scn button{min-height:44px;padding:0 16px;border:1px solid rgba(245,245,245,.35);border-radius:4px;background:rgba(9,9,9,.4);cursor:pointer;font-size:14px;font-weight:600;backdrop-filter:blur(6px)}
 .scn button[aria-pressed=true]{background:var(--sk);border-color:var(--sk);color:var(--bk)}
 .scn-n{margin-top:12px;font-size:13px;color:#bdbdbd}
+@media(max-width:760px){
+#atmosfera{height:auto;min-height:0;display:block}
+#atmosfera .bg{position:relative;inset:auto;aspect-ratio:3/2;overflow:hidden}
+#atmosfera::after{display:none}
+#atmosfera .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bk) 0%,transparent 38%);pointer-events:none}
+#atmosfera .in{margin-top:-44px;padding-bottom:56px}
+}
 </style>
 <section id="atmosfera" data-dot="Atmosfera">
   <div class="bg" id="atBg"></div>
@@ -476,6 +484,7 @@ h2.big{font-size:clamp(38px,5.4vw,76px);margin-top:14px}
 .soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .soc a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border:1px solid rgba(245,245,245,.3);border-radius:4px;text-decoration:none;font-size:14px;font-weight:600}
 .soc a:hover{border-color:var(--sk);color:var(--sk)}
+@media(max-width:760px){#final .bg{inset:0 0 auto 0;height:auto;aspect-ratio:1/1}#final .bg img{object-position:50% 60%}#final .in{padding-top:calc(100vw - 96px)}}
 footer{position:relative;z-index:2;border-top:1px solid var(--ln)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:26px;font-size:13px;color:var(--mt)}
 #up{background:none;border:1px solid rgba(245,245,245,.3);border-radius:4px;min-height:44px;padding:0 18px;font-size:13px;font-weight:600;cursor:pointer}
