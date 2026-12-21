@@ -107,7 +107,19 @@ body.menu #mm{clip-path:inset(0 0 0 0)}
 @keyframes scf{to{transform:scaleX(1)}}
 canvas.pt{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height:100%}
 @media(pointer:coarse){#top canvas.pt{display:none}nav.top.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(9,9,9,.94)}}
-@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}.stage::before{background:linear-gradient(0deg,var(--bk) 4%,rgba(9,9,9,.55) 48%,rgba(9,9,9,.1) 75%)}}
+/* celular: vídeo em 16:9 inteiro no topo, texto embaixo */
+@media(max-width:760px){
+#top{height:auto;min-height:0}
+.stage{position:relative;inset:auto;padding-top:calc(60px + 56.25vw)}
+.stage .poster,.stage video{inset:60px 0 auto 0;height:56.25vw;object-position:50% 50%}
+.stage::before{inset:60px 0 auto 0;height:56.25vw;background:linear-gradient(0deg,var(--bk) 0%,rgba(9,9,9,0) 35%,rgba(9,9,9,.35) 100%)}
+.hero{position:relative;bottom:auto;padding:6px 0 64px;margin-top:-10px}
+.hero .in{grid-template-columns:minmax(0,1fr)}
+.hero h1{font-size:clamp(56px,17vw,96px)}
+.hero p{margin:10px 0 20px}
+.stats{margin-top:6px}
+.sc{top:calc(60px + 56.25vw - 14px);bottom:auto}
+}
 </style>
 <section id="top" aria-label="Abertura: o Skyline R34 GT-T Sakura ao pôr do sol, a porta abre, e depois o carro em drift numa estrada de serra à noite">
   <div class="stage" id="stage">
