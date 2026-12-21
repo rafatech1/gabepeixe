@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skyline R34 GT-T Sakura</title>
+<meta name="claude:search" content="Site cinematográfico em português de um Nissan Skyline R34 GT-T branco com adesivagem de flores de cerejeira e o nome do dono em japonês. A abertura é uma hero em vídeo, sem som, com três cenas em sequência: o carro ao pôr do sol com a porta abrindo, um drift noturno numa estrada de serra e a traseira com fumaça. Depois vêm um visualizador 360° de seis ângulos, vista explodida com pontos numerados, ficha técnica com blueprint, cards de ângulos com números gigantes, comparativo lado a lado entre o carro hoje e o projeto, lista de detalhes e cenários de luz. Visual grafite escuro com marcadores rosa sakura, no estilo de site de concessionária premium.">
+<link rel="preload" as="image" href="hero/poster.webp" media="(min-width:761px)" fetchpriority="high">
+<link rel="preload" as="image" href="hero/poster-m.webp" media="(max-width:760px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&family=Barlow+Condensed:ital,wght@1,700;1,800&family=Shippori+Mincho:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bk:#090909;--gr:#171717;--g2:#202020;--wh:#F5F5F5;--sk:#F3B6C8;--sk2:#E9A0B8;--mt:#A5A5A5;--ln:rgba(245,245,245,.12);--h:'Inter Tight',system-ui,sans-serif;--c:'Barlow Condensed','Arial Narrow',sans-serif;--jp:'Shippori Mincho','Hiragino Mincho ProN',serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--bk)}
+body{margin:0;background:var(--bk);color:var(--wh);font:16px/1.55 var(--h);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--h);font-weight:800;line-height:1.02;letter-spacing:-.035em;margin:0}
+h2 i,h1 i{font-style:italic;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.tag{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.06em;color:#e8e8e8}
+.tag::before{content:"///";color:var(--sk);letter-spacing:-.12em;font-style:italic}
+.tag s{text-decoration:none;color:var(--mt);font-weight:500}
+.jp{font-family:var(--jp);color:var(--sk)}
+.rv{opacity:0;transform:translateY(36px)}.rm .rv,.no-js .rv{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--sk);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="no-js">
+
+<style>
+#bar{position:fixed;left:0;bottom:0;height:3px;width:100%;background:var(--sk);transform:scaleX(0);transform-origin:0 50%;z-index:60}
+nav.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px clamp(18px,4vw,48px);transition:background .4s}
+nav.top.solid{background:rgba(9,9,9,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.logo{display:flex;align-items:center;gap:6px;font-family:var(--c);font-style:italic;font-weight:800;font-size:28px;letter-spacing:.02em;text-decoration:none;line-height:1}
+.logo b{color:var(--sk);letter-spacing:-.15em;margin-right:4px}
+nav.top ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav.top ul a{text-decoration:none;font-size:14px;font-weight:500;color:#cfcfcf;padding:12px 0;transition:color .3s}
+nav.top ul a:hover,nav.top ul a.on{color:var(--wh)}
+nav.top ul a.on{box-shadow:inset 0 -2px var(--sk)}
+.na{display:flex;align-items:center;gap:6px}
+.vis{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border:1px solid rgba(245,245,245,.3);border-radius:4px;text-decoration:none;font-size:13px;font-weight:600;transition:all .3s}
+.vis:hover{border-color:var(--sk);color:var(--sk)}
+#mb{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;position:relative}
+#mb i{position:absolute;left:10px;right:10px;height:2px;background:currentColor;transition:transform .35s,top .35s}
+#mb i:first-child{top:16px}#mb i:last-child{top:26px}
+body.menu #mb i:first-child{top:21px;transform:rotate(45deg)}body.menu #mb i:last-child{top:21px;transform:rotate(-45deg)}
+#mm{position:fixed;inset:0;z-index:45;background:rgba(9,9,9,.97);display:flex;flex-direction:column;justify-content:center;padding:0 28px;gap:4px;clip-path:inset(0 0 100% 0);transition:clip-path .6s cubic-bezier(.7,0,.2,1)}
+body.menu #mm{clip-path:inset(0 0 0 0)}
+#mm a{font-weight:800;letter-spacing:-.03em;font-size:clamp(32px,9vw,52px);text-decoration:none;line-height:1.25}
+#mm a::before{content:"/// ";color:var(--sk);font-size:.5em;vertical-align:middle;font-style:italic}
+@media(max-width:900px){nav.top ul,nav.top .vis{display:none}.na{margin-left:auto}#mb{display:block}}
+</style>
+<div id="bar"></div>
+<nav class="top" aria-label="Principal">
+  <a class="logo" href="#top"><b>///</b>SKYLINE</a>
+  <ul id="nl">
+    <li><a href="#maq">A máquina</a></li>
+    <li><a href="#giro">360°</a></li>
+    <li><a href="#lado">Lado a lado</a></li>
+    <li><a href="#anatomia">Anatomia</a></li>
+    <li><a href="#ficha">Ficha técnica</a></li>
+    <li><a href="#som">Som</a></li>
+    <li><a href="#dono">O dono</a></li>
+  </ul>
+  <div class="na"><button class="pp" type="button" aria-label="Pausar vídeo" aria-pressed="false">❚❚</button><a class="vis" href="#final">Ver o projeto <span aria-hidden="true">↗</span></a></div>
+  <button id="mb" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button>
+</nav>
+<div id="mm" aria-hidden="true"><a href="#maq">A máquina</a><a href="#giro">360°</a><a href="#angulos">Ângulos</a><a href="#lado">Lado a lado</a><a href="#anatomia">Anatomia</a><a href="#ficha">Ficha técnica</a><a href="#perto">Detalhes</a><a href="#som">Som do motor</a><a href="#atmosfera">Atmosfera</a><a href="#dono">O dono</a><a href="#final">O espírito</a></div>
+
+<style>
+#top{position:relative;height:100vh;height:100svh;min-height:520px;background:#000;overflow:hidden}
+#maq{position:absolute;left:0;bottom:0;height:1px;width:1px}
+.stage{position:absolute;inset:0;overflow:hidden;background:#000}
+.stage .poster,.stage video{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:55% 50%;display:block}
+.stage video{opacity:0;transition:opacity .8s ease;pointer-events:none}
+.stage video.on{opacity:1}
+.stage::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(9,9,9,.88) 0%,rgba(9,9,9,.25) 38%,rgba(9,9,9,0) 60%,rgba(9,9,9,.45) 100%),linear-gradient(90deg,rgba(9,9,9,.5),transparent 50%)}
+.hero{position:absolute;z-index:4;left:0;right:0;bottom:clamp(54px,9vh,90px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 40px;align-items:end}
+.hero h1{font-size:clamp(60px,10.5vw,170px);letter-spacing:-.055em;line-height:.88;margin:14px 0 6px}
+.hero p{max-width:40ch;color:#d2d2d2;margin:14px 0 24px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 24px;background:var(--sk);color:var(--bk);border:0;border-radius:4px;text-decoration:none;font-weight:700;font-size:15px;cursor:pointer;transition:background .3s,transform .3s}
+.btn:hover{background:var(--wh);transform:translateY(-2px)}
+.lk{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-size:14px;font-weight:600;color:#ddd}
+.lk i{width:32px;height:32px;border:1px solid rgba(245,245,245,.4);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px}
+.stats{display:flex;gap:clamp(18px,3vw,40px)}
+.stats>div{display:flex;flex-direction:column}
+.stats b{font-size:clamp(20px,2vw,28px);font-weight:700;letter-spacing:-.02em}
+.stats span{font-size:12px;color:var(--mt)}
+.sc{position:absolute;z-index:6;left:clamp(18px,4vw,48px);right:clamp(18px,4vw,48px);bottom:20px;display:flex;gap:8px}
+.sc i{flex:1;height:2px;background:rgba(245,245,245,.18);position:relative;overflow:hidden}
+.sc i::after{content:"";position:absolute;inset:0;background:var(--sk);transform:scaleX(0);transform-origin:0}
+.sc i.done::after{transform:scaleX(1)}
+.sc i.on::after{animation:scf var(--d,7s) linear forwards}
+.paused .sc i.on::after{animation-play-state:paused}
+.pp{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(245,245,245,.35);background:rgba(9,9,9,.45);color:var(--wh);font-size:11px;letter-spacing:-.1em;cursor:pointer;display:grid;place-items:center}
+.pp:hover{border-color:var(--sk);color:var(--sk)}
+.hero-off .pp{display:none}
+@keyframes scf{to{transform:scaleX(1)}}
+canvas.pt{position:absolute;inset:0;z-index:3;pointer-events:none;width:100%;height:100%}
+@media(pointer:coarse){#top canvas.pt{display:none}nav.top.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(9,9,9,.94)}}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}.stage::before{background:linear-gradient(0deg,var(--bk) 4%,rgba(9,9,9,.55) 48%,rgba(9,9,9,.1) 75%)}}
+</style>
+<section id="top" aria-label="Abertura: o Skyline R34 GT-T Sakura ao pôr do sol, a porta abre, e depois o carro em drift numa estrada de serra à noite">
+  <div class="stage" id="stage">
+    <picture><source media="(max-width:760px)" srcset="hero/poster-m.webp"><img class="poster" src="hero/poster.webp" alt="" fetchpriority="high" decoding="async"></picture>
+    <video muted playsinline preload="auto" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+    <video muted playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+    <canvas class="pt" data-n="14" aria-hidden="true"></canvas>
+    <div class="hero" id="hero"><div class="wrap in">
+      <div>
+        <div class="tag hx">NISSAN <s>/</s> SKYLINE R34 GT-T</div>
+        <h1 class="hx">SKYLINE</h1>
+        <p class="hx"><strong style="color:var(--wh)">Além da lenda.</strong> Uma expressão da cultura JDM. Uma personalidade que não precisa de apresentações.</p>
+        <div class="cta hx"><a class="btn" href="#maq">Conhecer o projeto <span aria-hidden="true">↓</span></a><a class="lk" href="#giro"><i aria-hidden="true">↻</i>Ver em 360°</a></div>
+      </div>
+      <div class="stats hx"><div><b>2.5 L6</b><span>Turbo</span></div><div><b>280 cv</b><span>RB25DET</span></div><div><b>RWD</b><span>Tração traseira</span></div></div>
+    </div></div>
+    <div class="sc" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <div id="maq"></div>
+</section>
+
+<style>
+#giro{position:relative;padding:clamp(90px,12vw,150px) 0 clamp(60px,8vw,100px);background:radial-gradient(ellipse at 50% 75%,#241a1e 0%,var(--bk) 62%)}
+.gr-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.gr-st{position:relative;margin:clamp(24px,4vw,48px) auto 0;max-width:min(1100px,calc((100vh - 230px) * 1.187));aspect-ratio:888/748;cursor:grab;touch-action:pan-y;user-select:none}
+.gr-st:active{cursor:grabbing}
+.gr-st img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease;border-radius:6px;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 60%,transparent 100%)}
+.gr-st img.on{opacity:1}
+.gr-ang{position:absolute;left:50%;top:clamp(10px,3vw,30px);transform:translateX(-50%);font-family:var(--c);font-style:italic;font-weight:800;font-size:clamp(60px,10vw,150px);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(245,245,245,.3);pointer-events:none;z-index:2}
+.gr-ui{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;max-width:900px;margin:22px auto 0}
+.gr-ui button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(245,245,245,.35);background:none;cursor:pointer;font-size:18px;transition:all .3s}
+.gr-ui button:hover{background:var(--sk);color:var(--bk);border-color:var(--sk)}
+.gr-rail{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.gr-rail span{height:44px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;font-size:12px;color:var(--mt);cursor:pointer;text-align:center}
+.gr-rail span::after{content:"";height:3px;background:rgba(245,245,245,.16);border-radius:2px;transition:background .3s}
+.gr-rail span.on{color:var(--wh)}.gr-rail span.on::after{background:var(--sk)}
+.gr-tip{text-align:center;margin-top:14px;font-size:13px;color:var(--mt)}
+@media(max-width:600px){.gr-rail span{font-size:0}.gr-rail span.on{font-size:12px}}
+</style>
+<section id="giro" data-dot="360°">
+  <div class="wrap">
+    <div class="gr-hd">
+      <div><div class="tag rv">360° <s>/</s> PROJETO SAKURA</div><h2 class="big rv">Gire <i>a máquina</i></h2></div>
+      <p class="rv" style="color:#bdbdbd;max-width:36ch;margin:0">Seis ângulos do mesmo carro. Arraste a foto, use as setas ou toque num ângulo.</p>
+    </div>
+    <div class="gr-st rv" id="grS" tabindex="0" aria-label="Visualizador de ângulos. Use as setas do teclado para girar."><div class="gr-ang" id="grA" aria-hidden="true">01</div></div>
+    <div class="gr-ui"><button id="grP" aria-label="Ângulo anterior">←</button><div class="gr-rail" id="grR"></div><button id="grN" aria-label="Próximo ângulo">→</button></div>
+    <p class="gr-tip" id="grT"></p>
+  </div>
+</section>
+
+<style>
+#angulos{padding:clamp(90px,12vw,150px) 0;background:var(--bk)}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:clamp(28px,4vw,48px)}
+h2.big{font-size:clamp(38px,5.4vw,76px);margin-top:14px}
+.hd .note{font-size:13px;color:var(--mt)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:0 calc(-1*clamp(18px,4vw,48px))}
+.card{position:relative;background:linear-gradient(180deg,#1c1c1c,#0f0f0f);overflow:hidden;cursor:pointer;text-align:left;display:flex;flex-direction:column;min-height:min(78vh,720px);transition:filter .5s}
+.cards:hover .card:not(:hover){filter:brightness(.55) saturate(.7)}
+.card .big{position:absolute;left:0;right:0;top:clamp(18px,3vw,40px);z-index:1;text-align:center;font-family:var(--c);font-style:italic;font-weight:800;font-size:clamp(90px,12vw,210px);line-height:.9;color:var(--wh);letter-spacing:-.03em;pointer-events:none;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.card .big.p{color:var(--sk)}
+.card .big.o{color:transparent;-webkit-text-stroke:2px rgba(245,245,245,.55)}
+.card:hover .big{transform:translateY(-10px) scale(1.04)}
+.card .im{position:relative;z-index:2;flex:1;margin-top:clamp(90px,10vw,170px);overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent)}
+.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.card:hover .im img{transform:scale(1.07)}
+.card .tb{display:flex;gap:16px;padding:14px clamp(16px,2vw,26px) 0;font-size:12px;color:var(--mt)}
+.card .tb span{padding:8px 0 6px;cursor:pointer}
+.card .tb span::before{content:"/ ";color:var(--sk)}
+.card .tb span.on{color:var(--wh);box-shadow:inset 0 -2px var(--sk)}
+.card .ft{display:flex;justify-content:space-between;align-items:end;gap:10px;padding:12px clamp(16px,2vw,26px) 22px}
+.card .ft small{display:block;font-size:12px;color:var(--mt)}
+.card .ft b{font-size:20px;letter-spacing:-.02em}
+.card .ft em{font-style:normal;font-size:13px;color:var(--sk);white-space:nowrap}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}.card{min-height:560px}}
+#mod{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;background:rgba(9,9,9,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .4s}
+#mod.on{opacity:1;pointer-events:auto}
+.mbox{width:min(1000px,100%);max-height:94vh;overflow:auto;background:var(--gr);border-radius:8px;border:1px solid var(--ln);transform:translateY(30px) scale(.97);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#mod.on .mbox{transform:none}
+.mim{position:relative;aspect-ratio:16/9;background:#000}
+.mim img{width:100%;height:100%;object-fit:cover}
+.mim button{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(9,9,9,.6);cursor:pointer;font-size:18px}
+.mim button:hover{background:var(--sk);color:var(--bk)}
+#mp{left:14px}#mn{right:14px}
+#mx{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(9,9,9,.6);cursor:pointer;font-size:20px}
+.mtx{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 30px;padding:22px clamp(18px,3vw,32px) 28px}
+.mtx h3{font-size:clamp(24px,3vw,34px)}
+.mtx p{grid-column:1;color:#c4c4c4;margin:0;max-width:52ch}
+.mtx .ct{font-size:13px;color:var(--mt);align-self:start}
+</style>
+<section id="angulos" data-dot="Ângulos">
+  <div class="wrap">
+    <div class="hd">
+      <div><div class="tag rv">GALERIA <s>/</s> ÂNGULOS</div><h2 class="big rv">Cada ângulo <i>conta uma história</i></h2></div>
+      <div class="note rv">Toque num card para abrir a galeria</div>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+<div id="mod" role="dialog" aria-modal="true" aria-labelledby="mt" aria-hidden="true">
+  <div class="mbox">
+    <div class="mim"><img id="mi" src="" alt=""><button id="mp" aria-label="Foto anterior">←</button><button id="mn" aria-label="Próxima foto">→</button><button id="mx" aria-label="Fechar">×</button></div>
+    <div class="mtx"><h3 id="mt"></h3><span class="ct" id="mc"></span><p id="md"></p></div>
+  </div>
+</div>
+
+<style>
+#lado{padding:clamp(80px,10vw,130px) 0;background:var(--wh);color:var(--bk)}
+#lado .tag{color:#222}
+#lado .tag s{color:#777}
+.cmp-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:22px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button{min-height:44px;padding:0 16px;border:1px solid #d6d6d6;background:#fff;border-radius:4px;cursor:pointer;font-size:14px;font-weight:600;color:#333}
+.opts button[aria-pressed=true]{background:var(--bk);color:var(--wh);border-color:var(--bk)}
+.cmp-lbl{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;padding:14px 0;border-top:1px solid #ddd;font-weight:700;font-size:clamp(16px,1.8vw,20px)}
+.cmp-lbl span:last-child{text-align:right}
+.cmp-lbl i{font-style:normal;color:#999;font-weight:500}
+.cmp{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:6px;background:#111;touch-action:pan-y;user-select:none;cursor:ew-resize}
+.cmp::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;z-index:1;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.6),transparent)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform .7s cubic-bezier(.2,.7,.2,1),object-position .7s cubic-bezier(.2,.7,.2,1)}
+.cmp .aw{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.cmp .hd2{z-index:2;position:absolute;top:0;bottom:0;left:var(--p,50%);width:2px;background:var(--wh);transform:translateX(-1px)}
+.cmp .hd2 b{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:var(--sk);color:var(--bk);transform:translate(-50%,-50%);display:grid;place-items:center;font-size:15px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.cmp .cl{position:absolute;bottom:16px;z-index:2;color:var(--wh);text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.cmp .cl small{display:block;font-size:12px;opacity:.85}
+.cmp .cl strong{font-size:clamp(22px,3vw,36px);letter-spacing:-.03em}
+.cmp .l{left:18px}.cmp .r{right:18px;text-align:right}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp-note{font-size:14px;color:#555;margin:16px 0 0;max-width:70ch}
+@media(max-width:600px){.cmp{aspect-ratio:4/3}.cmp .cl strong{font-size:16px;display:block;max-width:40vw}.cmp .cl{bottom:12px}}
+</style>
+<section id="lado" data-dot="Lado a lado">
+  <div class="wrap">
+    <div class="cmp-top">
+      <div><div class="tag rv">COMPARATIVO</div><h2 class="big rv" style="letter-spacing:-.045em">Lado a lado</h2></div>
+      <div class="opts rv" id="opts" role="group" aria-label="O que comparar"></div>
+    </div>
+    <div class="cmp-lbl"><span>Hoje</span><i aria-hidden="true">⇄</i><span>Projeto Sakura</span></div>
+    <div class="cmp" id="cmp">
+      <img class="b" id="cmpB" src="hero.webp" alt="O carro com o projeto Sakura">
+      <div class="aw"><img class="a" id="cmpA" src="today-front.webp" alt="O carro hoje, branco de fábrica"></div>
+      <div class="hd2"><b aria-hidden="true">‹ ›</b></div>
+      <div class="cl l"><small id="cla">Pintura</small><strong id="clA"></strong></div>
+      <div class="cl r"><small id="clb">Pintura</small><strong id="clB"></strong></div>
+      <input id="rng" type="range" min="0" max="100" value="50" aria-label="Arraste para comparar o carro hoje com o projeto">
+    </div>
+    <p class="cmp-note" id="cn"></p>
+  </div>
+</section>
+
+<style>
+#anatomia{padding:clamp(90px,12vw,150px) 0;background:linear-gradient(180deg,#e9e4df,#d8d1ca);color:var(--bk)}
+#anatomia .tag{color:#222}#anatomia .tag s{color:#777}
+.an-wrap{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(20px,3vw,40px);align-items:start;margin-top:clamp(24px,4vw,44px)}
+.an-im{position:relative}
+.an-im img{width:100%;height:auto;mix-blend-mode:multiply}
+.hs{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:0;background:var(--bk);color:var(--wh);font-size:12px;font-weight:700;cursor:pointer;display:grid;place-items:center;transition:transform .3s,background .3s;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.hs::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid var(--sk2);animation:pu 2.2s ease-out infinite}
+@keyframes pu{0%{transform:scale(.7);opacity:1}100%{transform:scale(1.5);opacity:0}}
+.hs:hover,.hs.on{background:var(--sk2);color:var(--bk);transform:scale(1.15)}
+.an-card{position:sticky;top:96px;background:var(--bk);color:var(--wh);border-radius:6px;padding:24px}
+.an-card .n{font-family:var(--c);font-style:italic;font-weight:800;font-size:64px;line-height:1;color:var(--sk)}
+.an-card h3{font-size:26px;margin:8px 0 10px}
+.an-card p{color:#c4c4c4;margin:0 0 18px;font-size:15px}
+.an-card nav{display:flex;gap:8px}
+.an-card nav button{flex:1;min-height:44px;border:1px solid rgba(245,245,245,.25);background:none;border-radius:4px;cursor:pointer;font-size:14px}
+.an-card nav button:hover{border-color:var(--sk);color:var(--sk)}
+.an-note{font-size:13px;color:#555;margin-top:14px}
+@media(max-width:900px){.an-wrap{grid-template-columns:minmax(0,1fr)}.hs{width:28px;height:28px;margin:-14px 0 0 -14px;font-size:11px}.an-card{position:static}}
+</style>
+<section id="anatomia" data-dot="Anatomia">
+  <div class="wrap">
+    <div class="tag rv">ANATOMIA DO PROJETO</div>
+    <h2 class="big rv">Peça <i>por peça</i></h2>
+    <div class="an-wrap">
+      <div class="an-im rv" id="anI"><img src="explodido.webp" alt="Vista explodida do R34 GT-T Sakura: carroceria, motor, suspensão, rodas, portas, aerofólio e interior separados" loading="lazy"></div>
+      <div class="an-card" aria-live="polite"><div class="n" id="anN">01</div><h3 id="anT"></h3><p id="anD"></p><nav><button id="anP" type="button">← Anterior</button><button id="anX" type="button">Próximo →</button></nav></div>
+    </div>
+    <p class="an-note">Ilustração do projeto. Toque nos pontos numerados.</p>
+  </div>
+</section>
+
+<style>
+#ficha{padding:clamp(90px,12vw,150px) 0;background:var(--bk)}
+.fc-big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin:clamp(28px,4vw,48px) 0 2px}
+.fc-big div{background:var(--gr);padding:clamp(18px,2.4vw,30px)}
+.fc-big b{display:block;font-size:clamp(34px,4.4vw,64px);letter-spacing:-.05em;line-height:1}
+.fc-big b small{font-size:.4em;letter-spacing:0;color:var(--sk);margin-left:4px}
+.fc-big span{font-size:13px;color:var(--mt)}
+.fc-gauge{position:relative;width:100%;max-width:140px;aspect-ratio:1;margin-bottom:12px}
+.fc-gauge svg{width:100%;height:100%}
+.fc-bp{position:relative;background:#0b0b0b;overflow:hidden;cursor:zoom-in}
+.fc-bp img{width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.fc-bp.z{cursor:zoom-out}.fc-bp.z img{transform:scale(1.8)}
+.fc-hint{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:12px;font-size:13px;color:var(--mt)}
+@media(max-width:820px){.fc-big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="ficha" data-dot="Ficha técnica">
+  <div class="wrap">
+    <div class="tag rv">FICHA TÉCNICA <s>/</s> ER34 GT-T</div>
+    <h2 class="big rv">Os números <i>por trás da lenda</i></h2>
+    <div class="fc-big rv">
+      <div><b>280<small>cv</small></b><span>a 6.400 rpm</span></div>
+      <div><b>343<small>N·m</small></b><span>35,0 kgfm a 3.200 rpm</span></div>
+      <div><b>2.498<small>cc</small></b><span>RB25DET · 6 em linha turbo</span></div>
+      <div><b>FR</b><span>Motor dianteiro, tração traseira</span></div>
+    </div>
+    <div class="fc-bp rv" id="fcB"><img src="blueprint.webp" alt="Blueprint do Skyline R34 GT-T Sakura com vistas lateral, frontal, traseira e superior, medidas e componentes" loading="lazy"></div>
+    <div class="fc-hint"><span>Toque no blueprint para ampliar.</span><span>Medidas do ER34 GT-T cupê: 4.580 × 1.725 × 1.340 mm · entre-eixos 2.665 mm.</span></div>
+  </div>
+</section>
+
+<style>
+#perto{padding:clamp(90px,12vw,150px) 0;background:var(--bk)}
+.pt-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.pt-im{position:relative;aspect-ratio:4/3.4;border-radius:6px;overflow:hidden;background:var(--gr)}
+.pt-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.pt-im img.on{opacity:1;transform:none}
+.pt-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln)}
+.pt-list li{border-bottom:1px solid var(--ln)}
+.pt-list button{width:100%;background:none;border:0;padding:20px 0;text-align:left;cursor:pointer;display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:10px;align-items:baseline}
+.pt-list button span{font-family:var(--c);font-style:italic;font-weight:800;font-size:20px;color:var(--mt)}
+.pt-list button strong{font-size:clamp(20px,2.2vw,26px);letter-spacing:-.03em;color:#9a9a9a;transition:color .3s}
+.pt-list button em{font-style:normal;color:var(--sk);opacity:0;transition:opacity .3s}
+.pt-list li.on strong{color:var(--wh)}.pt-list li.on em{opacity:1}.pt-list li.on span{color:var(--sk)}
+.pt-list p{margin:0;padding:0 0 0 2.9em;max-height:0;overflow:hidden;color:#bdbdbd;transition:max-height .5s,padding .5s}
+.pt-list li.on p{max-height:160px;padding-bottom:20px}
+.pt-miss{margin-top:22px;font-size:13px;color:var(--mt)}
+@media(max-width:820px){.pt-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="perto" data-dot="Detalhes">
+  <div class="wrap">
+    <div class="tag rv">DETALHES</div>
+    <h2 class="big rv" style="margin-bottom:clamp(28px,4vw,48px)">Onde olhar <i>de perto</i></h2>
+    <div class="pt-grid">
+      <div class="pt-im rv" id="pti"></div>
+      <div><ul class="pt-list" id="ptl"></ul><p class="pt-miss">Fotos de interior, painel e volante entram aqui assim que forem feitas.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#som{position:relative;padding:clamp(90px,12vw,150px) 0;background:radial-gradient(ellipse at 78% 50%,#2a1a20 0%,var(--bk) 62%);overflow:hidden}
+.som-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.som-tx h2{font-size:clamp(40px,6vw,92px);letter-spacing:-.05em;margin-top:14px}
+.som-tx p{color:#c9c9c9;max-width:44ch;margin:18px 0 28px}
+.som-btn{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;min-height:64px;padding:0 34px;font-size:17px}
+.som-btn[aria-pressed=true]{background:var(--wh);transform:scale(.98)}
+.som-btn span:first-child{color:#c3102f;font-size:14px}
+.som-v{display:flex;align-items:center;gap:12px;margin-top:22px;max-width:360px;font-size:13px;color:#cfcfcf}
+.som-v input{flex:1;min-width:0;height:44px;accent-color:var(--sk);cursor:pointer;background:transparent}
+.som-v output{width:3.2em;text-align:right;font-variant-numeric:tabular-nums;color:var(--wh)}
+.som-vt{letter-spacing:.2em;font-size:11px;text-transform:uppercase;color:var(--mt)}
+.som-tx .som-n{font-size:13px;color:var(--mt);margin:18px 0 0}
+.som-g{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto}
+.som-g svg{width:100%;height:100%;overflow:visible}
+.som-r{position:absolute;left:0;right:0;top:56%;text-align:center;pointer-events:none}
+.som-r b{display:block;font-family:var(--c);font-style:italic;font-weight:800;font-size:clamp(38px,6.6vw,66px);line-height:1;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.som-r span{font-size:12px;letter-spacing:.3em;color:var(--sk)}
+.som-bs{position:absolute;left:18%;right:18%;bottom:4%;height:6px;border-radius:3px;background:rgba(245,245,245,.14);overflow:hidden}
+.som-bs i{position:absolute;inset:0;background:var(--sk);transform:scaleX(0);transform-origin:0}
+.som-bl{position:absolute;left:18%;bottom:calc(4% + 14px);font-size:11px;letter-spacing:.25em;color:var(--mt)}
+.som-f{position:absolute;left:0;right:0;top:20%;text-align:center;font-family:var(--c);font-style:italic;font-weight:800;font-size:clamp(22px,3.6vw,34px);letter-spacing:.14em;color:var(--sk);opacity:0;transition:opacity .15s;pointer-events:none}
+.som-f.on{opacity:1}
+.som-g.fl svg{animation:shk .09s linear infinite}
+@keyframes shk{0%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}50%{transform:translate(-1.5px,1px)}75%{transform:translate(1px,1.5px)}}
+@media(max-width:820px){.som-in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="som" data-dot="Som" aria-label="Som do motor: segure para acelerar e solte para ouvir o flutter">
+  <div class="wrap som-in">
+    <div class="som-tx">
+      <div class="tag rv">SOM <s>/</s> RB25DET</div>
+      <h2 class="rv">Ouça o R34 <i>cortar o giro.</i></h2>
+      <p class="rv">Aperte o botão e ouça o R34 acelerar e cortar o giro. Fique atento ao flutter do turbo quando o ponteiro cai.</p>
+      <button class="btn som-btn rv" id="somBtn" type="button" aria-pressed="false"><span aria-hidden="true">●</span><span id="somBtnT">Ouvir o motor</span></button>
+      <label class="som-v" for="somVol"><span aria-hidden="true" id="somVi">🔊</span><span class="som-vt">Volume</span><input id="somVol" type="range" min="0" max="100" value="80" aria-label="Volume do som do motor"><output id="somVo" for="somVol">80%</output></label>
+      <p class="som-n">Use fones ou aumente o volume do aparelho.</p>
+    </div>
+    <div class="som-g" id="somG" aria-hidden="true">
+      <svg viewBox="-110 -110 220 220" id="somS"></svg>
+      <div class="som-f" id="somF">FLUTTER</div>
+      <div class="som-r"><b id="somRpm">0</b><span>RPM</span></div>
+      <div class="som-bl">TURBO</div><div class="som-bs"><i id="somB"></i></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#atmosfera{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;display:flex;align-items:flex-end}
+#atmosfera .bg{position:absolute;inset:0}
+#atmosfera .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;opacity:0;transition:opacity 1.2s ease}
+#atmosfera .bg img.on{opacity:1}
+#atmosfera::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bk) 0%,rgba(9,9,9,.2) 50%,rgba(9,9,9,.45) 100%);pointer-events:none}
+#atmosfera .in{position:relative;z-index:3;width:100%;padding-bottom:clamp(40px,7vh,80px)}
+#atmosfera h2{font-size:clamp(36px,5.4vw,78px);max-width:15ch;margin-top:14px}
+.scn{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.scn button{min-height:44px;padding:0 16px;border:1px solid rgba(245,245,245,.35);border-radius:4px;background:rgba(9,9,9,.4);cursor:pointer;font-size:14px;font-weight:600;backdrop-filter:blur(6px)}
+.scn button[aria-pressed=true]{background:var(--sk);border-color:var(--sk);color:var(--bk)}
+.scn-n{margin-top:12px;font-size:13px;color:#bdbdbd}
+</style>
+<section id="atmosfera" data-dot="Atmosfera">
+  <div class="bg" id="atBg"></div>
+  <div class="wrap in">
+    <div class="tag rv">ATMOSFERA <s>/</s> JAPÃO</div>
+    <h2 class="rv">Inspirado no Japão. <i>Feito para ser lembrado.</i></h2>
+    <div class="scn rv" id="scn" role="group" aria-label="Escolher a luz da cena"></div>
+    <p class="scn-n" id="scnN"></p>
+  </div>
+</section>
+
+<style>
+#full{position:relative;height:120vh;overflow:hidden}
+#full .bg{position:absolute;inset:-10% 0}
+#full .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#full .veil{position:absolute;inset:0;background:var(--bk)}
+#full::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(9,9,9,.2),rgba(9,9,9,.85))}
+#full h2{position:absolute;z-index:3;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:clamp(44px,8.5vw,140px);padding:0 16px;letter-spacing:-.05em}
+#full h2 small{font-family:var(--jp);font-weight:600;font-size:clamp(16px,1.8vw,22px);color:var(--sk);letter-spacing:.4em;margin-top:22px}
+</style>
+<section id="full" aria-label="Uma máquina. Mil emoções.">
+  <div class="bg"><img src="cenas/painel.webp" alt="" loading="lazy"></div>
+  <div class="veil" id="veil"></div>
+  <h2><span class="fw">Uma máquina.</span><i class="fw">Mil emoções.</i><small class="fw">千の感情</small></h2>
+</section>
+
+<style>
+#dono{padding:clamp(90px,12vw,150px) 0;background:var(--gr)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ow-im{aspect-ratio:4/4.8;border-radius:6px;overflow:hidden}
+.ow-im img{width:100%;height:100%;object-fit:cover}
+.own h2{font-size:clamp(48px,7.5vw,112px);letter-spacing:-.05em;margin-top:14px}
+.own .jp{font-size:clamp(26px,3.2vw,40px);margin:8px 0 22px;display:block}
+.own p{color:#c4c4c4;max-width:46ch}
+.tl{margin-top:30px;border-top:1px solid var(--ln)}
+.tl div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.tl b{font-size:14px;font-weight:700}
+.tl b::before{content:"/// ";color:var(--sk);font-style:italic}
+.tl span{color:#cfcfcf;font-size:15.5px}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="dono" data-dot="O dono">
+  <div class="wrap split">
+    <div class="ow-im rv"><img class="px" src="owner.webp" alt="Gabepeixe, dono do carro, encostado no R34 GT-T branco" loading="lazy"></div>
+    <div class="own">
+      <div class="tag rv">O DONO</div>
+      <h2 class="rv">Gabepeixe</h2>
+      <span class="jp rv">ガベペイシェ</span>
+      <p class="rv">Ele escolheu o próprio R34 GT-T no Japão, direto do pátio de leilão. Branco, original, pronto para receber a identidade que vai fazer dele algo só seu.</p>
+      <div class="tl">
+        <div class="rv"><b>Hoje</b><span>Branco de fábrica, rodas escuras, sem aerofólio.</span></div>
+        <div class="rv"><b>O projeto</b><span>Adesivagem Sakura, rodas brancas de seis raios, aerofólio em carbono e o nome em katakana.</span></div>
+        <div class="rv"><b>Para sempre</b><span>Um GT-T com assinatura própria.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#final{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+#final .bg{position:absolute;inset:0}
+#final .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;filter:sepia(.35) saturate(1.25) hue-rotate(-12deg) brightness(.7) contrast(1.05)}
+#final .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,140,90,.3),rgba(233,160,184,.16) 40%,var(--bk) 92%)}
+#final .in{position:relative;z-index:2;padding:30vh 0 50px}
+#final h2{font-size:clamp(48px,9vw,150px);letter-spacing:-.05em;max-width:11ch;margin-top:14px}
+#final p{color:#d6d6d6;margin:18px 0 32px;max-width:40ch}
+.soc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.soc a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border:1px solid rgba(245,245,245,.3);border-radius:4px;text-decoration:none;font-size:14px;font-weight:600}
+.soc a:hover{border-color:var(--sk);color:var(--sk)}
+footer{position:relative;z-index:2;border-top:1px solid var(--ln)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:26px;font-size:13px;color:var(--mt)}
+#up{background:none;border:1px solid rgba(245,245,245,.3);border-radius:4px;min-height:44px;padding:0 18px;font-size:13px;font-weight:600;cursor:pointer}
+#up:hover{border-color:var(--sk);color:var(--sk)}
+</style>
+<section id="final" data-dot="O espírito">
+  <div class="bg"><img src="today-rear.webp" alt="Traseira do R34 GT-T com as quatro lanternas redondas, em luz de fim de tarde" loading="lazy"></div>
+  <div class="wrap in">
+    <div class="tag rv">NISSAN SKYLINE R34 GT-T</div>
+    <h2 class="rv">O espírito <i>nunca se apaga.</i></h2>
+    <p class="rv">Do pátio de leilão no Japão para as ruas, com flores de cerejeira e um nome escrito em katakana.</p>
+    <div class="cta rv"><a class="btn" href="#top">Voltar ao início <span aria-hidden="true">↑</span></a><a class="lk" href="#lado"><i aria-hidden="true">⇄</i>Rever o antes e depois</a></div>
+    <div class="soc rv"><a href="https://www.instagram.com/gabepeixe" rel="noopener">Instagram · gabepeixe</a><a href="https://kick.com/gabepeixe" rel="noopener">Kick · gabepeixe</a><a href="https://www.youtube.com/@CortesdoGabepeixe" rel="noopener">YouTube · Cortes do Gabepeixe</a></div>
+  </div>
+  <footer><div class="wrap"><span><b style="color:var(--sk);font-style:italic">///</b> SKYLINE <span class="jp">桜</span> · Projeto ER34 GT-T Sakura · Gabepeixe</span><button id="up">↑ Topo</button></div></footer>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const body=document.body;body.classList.remove('no-js');if(RM)body.classList.add('rm');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let lenis=null;
+const goTo=t=>{if(lenis)lenis.scrollTo(t,{duration:1.6});else (typeof t==='number'?scrollTo({top:t,behavior:RM?'auto':'smooth'}):t.scrollIntoView({behavior:RM?'auto':'smooth'}))};
+
+/* ---- cards ---- */
+const cards=[
+ {n:'R34',o:'p',t:'Frente e perfil',s:'Projeto Sakura',e:'Ver galeria',v:[['3/4','a-34frente.webp'],['Frente','a-frente.webp'],['Perfil','a-perfil.webp']]},
+ {n:'GT-T',o:'o',t:'Traseira e lanternas',s:'Assinatura Skyline',e:'Ver galeria',v:[['Traseira','a-traseira.webp'],['3/4','a-34tras.webp'],['Hoje','today-rear.webp']]},
+ {n:'桜',o:'p',t:'Sakura e rodas',s:'Detalhes do projeto',e:'Ver galeria',v:[['Sakura','hero.webp'],['Rodas','d-wheel.webp'],['Nome','d-kanji.webp']]}];
+const gal=[
+ ['a-34frente.webp','Três-quartos dianteiro','Capô em carbono, rodas brancas e o nome em katakana na porta.'],
+ ['a-frente.webp','Frente','Faróis afiados e a grade do R34 de frente.'],
+ ['a-perfil.webp','Perfil','A linha inteira do cupê, com as cerejeiras na traseira e o nome na porta.'],
+ ['a-34tras.webp','Três-quartos traseiro','Aerofólio em carbono, lanternas redondas e as flores subindo pela lateral.'],
+ ['a-traseira.webp','Traseira','Os quatro círculos e o aerofólio alto, de frente.'],
+ ['a-34tras2.webp','Três-quartos traseiro, lado direito','O outro lado do projeto, com o mesmo sakura e o mesmo nome.'],
+ ['hero.webp','Três-quartos traseiro','O projeto completo ao pôr do sol: aerofólio em carbono, rodas brancas e as cerejeiras atravessando a lateral.'],
+ ['d-front.webp','Perfil dianteiro','Postura baixa, roda de seis raios e o nome em katakana fechando a porta.'],
+ ['d-sakura.webp','Sakura','Galhos com flores de miolo dourado e pétalas soltas que seguem em direção à porta.'],
+ ['today-rear.webp','Traseira, hoje','As quatro lanternas redondas que todo mundo reconhece de longe, como o carro está agora.'],
+ ['d-tail.webp','Lanternas','A assinatura do Skyline em close, com o emblema na tampa do porta-malas.'],
+ ['d-wing.webp','Aerofólio','Fibra de carbono aparente sobre a carroceria branca.'],
+ ['d-wheel.webp','Rodas','Seis raios brancos com pinças de freio vermelhas à mostra.'],
+ ['d-kanji.webp','ガベペイシェ','O nome do dono, Gabepeixe, escrito em katakana na porta.'],
+ ['today-front.webp','Frente, hoje','Faróis afiados e capô longo, no pátio de leilão sob chuva.']];
+const cw=$('#cards');
+cw.innerHTML=cards.map((c,i)=>`<div class="card" role="button" tabindex="0" data-i="${i}" aria-label="Abrir galeria: ${c.t}"><div class="big ${c.o}" aria-hidden="true">${c.n}</div><div class="im"><img src="${c.v[0][1]}" alt="${c.t}" loading="lazy"></div><div class="tb" role="tablist">${c.v.map((v,j)=>`<span role="tab" tabindex="-1" data-j="${j}" class="${j?'':'on'}">${v[0]}</span>`).join('')}</div><div class="ft"><div><small>${c.s}</small><b>${c.t}</b></div><em>${c.e} ↗</em></div></div>`).join('');
+cw.addEventListener('click',e=>{
+ const card=e.target.closest('.card');if(!card)return;const c=cards[+card.dataset.i];
+ const tb=e.target.closest('.tb span');
+ if(tb){e.stopPropagation();const j=+tb.dataset.j;card.querySelectorAll('.tb span').forEach((s,k)=>s.classList.toggle('on',k===j));const im=card.querySelector('.im img');im.style.opacity=0;setTimeout(()=>{im.src=c.v[j][1];im.style.opacity=1},200);return}
+ const cur=card.querySelector('.im img').getAttribute('src');openM(Math.max(0,gal.findIndex(g=>g[0]===cur)));
+});
+cw.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();e.target.click()}});
+const mod=$('#mod'),mi=$('#mi');let mI=0,lastF=null;
+const showM=i=>{mI=(i+gal.length)%gal.length;const g=gal[mI];mi.src=g[0];mi.alt=g[1];$('#mt').textContent=g[1];$('#md').textContent=g[2];$('#mc').textContent=`${mI+1} / ${gal.length}`};
+const openM=i=>{lastF=document.activeElement;showM(i);mod.classList.add('on');mod.setAttribute('aria-hidden','false');lenis&&lenis.stop();$('#mx').focus()};
+const closeM=()=>{mod.classList.remove('on');mod.setAttribute('aria-hidden','true');lenis&&lenis.start();lastF&&lastF.focus()};
+$('#mp').onclick=()=>showM(mI-1);$('#mn').onclick=()=>showM(mI+1);$('#mx').onclick=closeM;
+mod.addEventListener('click',e=>{if(e.target===mod)closeM()});
+addEventListener('keydown',e=>{if(!mod.classList.contains('on'))return;if(e.key==='Escape')closeM();if(e.key==='ArrowRight')showM(mI+1);if(e.key==='ArrowLeft')showM(mI-1)});
+
+/* ---- lado a lado ---- */
+const cmpO=[
+ ['Pintura','Branco de fábrica','Branco + Sakura','Hoje a carroceria é branca original. No projeto, galhos de cerejeira rosa atravessam a lateral traseira.'],
+ ['Rodas','Escuras','Brancas, 6 raios','As rodas escuras de hoje dão lugar a rodas brancas de seis raios, com as pinças vermelhas aparecendo.'],
+ ['Aerofólio','Sem aerofólio','Carbono','O projeto adiciona um aerofólio alto em fibra de carbono sobre a tampa traseira.'],
+ ['Identidade','Original','ガベペイシェ','O nome do dono em katakana vai na porta. E continua sendo um GT-T, sem emblema de GT-R.']];
+/* enquadramento de cada comparação: foto de hoje, posição e zoom (a = hoje, b = projeto) */
+const cmpF=[
+ {a:'today-front.webp',ap:'50% 62%',as:1,ao:'50% 50%',bp:'45% 50%',bs:1,bo:'50% 50%'},
+ {a:'today-front.webp',ap:'50% 85%',as:1.25,ao:'70% 67%',bp:'45% 50%',bs:1.5,bo:'44% 77%'},
+ {a:'today-rear.webp',ap:'50% 30%',as:1,ao:'50% 50%',bp:'30% 50%',bs:1.5,bo:'8% 42%'},
+ {a:'today-front.webp',ap:'50% 62%',as:1.2,ao:'60% 55%',bp:'45% 50%',bs:1.35,bo:'73% 71%'}];
+const cA=$('#cmpA'),cB=$('#cmpB');
+const opts=$('#opts'),cmp=$('#cmp'),rng=$('#rng');
+opts.innerHTML=cmpO.map((o,i)=>`<button type="button" aria-pressed="${!i}" data-i="${i}">${o[0]}</button>`).join('');
+const setO=i=>{const o=cmpO[i],f=cmpF[i];if(!cA.src.endsWith(f.a))cA.src=f.a;cA.style.objectPosition=f.ap;cA.style.transform=`scale(${f.as})`;cA.style.transformOrigin=f.ao;cB.style.objectPosition=f.bp;cB.style.transform=`scale(${f.bs})`;cB.style.transformOrigin=f.bo;cA.alt=f.a.includes('rear')?'O carro hoje, traseira branca de fábrica':'O carro hoje, branco de fábrica';$('#cla').textContent=$('#clb').textContent=o[0];$('#clA').textContent=o[1];$('#clB').textContent=o[2];$('#cn').textContent=o[3];opts.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
+opts.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setO(+b.dataset.i)});setO(0);
+const setP=v=>cmp.style.setProperty('--p',v+'%');
+rng.addEventListener('input',()=>setP(rng.value));setP(50);
+
+/* ---- onde olhar de perto ---- */
+const pts=[
+ ['d-wheel.webp','Rodas e freios','Seis raios brancos, pneu de perfil baixo e pinças vermelhas à mostra.'],
+ ['d-sakura.webp','Adesivagem Sakura','Flores com miolo dourado e pétalas soltas que acompanham o vinco da lateral.'],
+ ['d-kanji.webp','Nome em katakana','ガベペイシェ: Gabepeixe em japonês, em traço de pincel preto na porta.'],
+ ['d-wing.webp','Aerofólio','Carbono aparente, suportes altos e perfil de corrida.'],
+ ['d-tail.webp','Lanternas','Os quatro círculos que são a marca registrada do Skyline.']];
+const pti=$('#pti'),ptl=$('#ptl');
+pti.innerHTML=pts.map((p,i)=>`<img src="${p[0]}" alt="${p[1]}" loading="lazy" class="${i?'':'on'}">`).join('');
+ptl.innerHTML=pts.map((p,i)=>`<li class="${i?'':'on'}"><button type="button" aria-expanded="${!i}" data-i="${i}"><span>${String(i+1).padStart(2,'0')}</span><strong>${p[1]}</strong><em aria-hidden="true">●</em></button><p>${p[2]}</p></li>`).join('');
+const setPt=i=>{pti.querySelectorAll('img').forEach((m,j)=>m.classList.toggle('on',j===i));ptl.querySelectorAll('li').forEach((l,j)=>{l.classList.toggle('on',j===i);l.firstElementChild.setAttribute('aria-expanded',j===i)})};
+ptl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setPt(+b.dataset.i)});
+ptl.addEventListener('mouseover',e=>{const b=e.target.closest('button');if(b&&matchMedia('(hover:hover)').matches)setPt(+b.dataset.i)});
+
+/* ---- som do motor: gravação do R34 (trecho a partir de 5 s), ponteiro e turbo acompanham o áudio ---- */
+(()=>{
+ const sec=$('#som'),btn=$('#somBtn'),btT=$('#somBtnT'),rpmE=$('#somRpm'),bst=$('#somB'),fl=$('#somF'),G2=$('#somG'),S=$('#somS');
+ const A0=-225,A1=45,R=92,pt=(a,r)=>[Math.cos(a*Math.PI/180)*r,Math.sin(a*Math.PI/180)*r];
+ let h=`<circle r="104" fill="rgba(9,9,9,.55)" stroke="rgba(245,245,245,.12)"/>`;
+ const arc=(f,t,r,c,w)=>{const a=pt(A0+(A1-A0)*f,r),b=pt(A0+(A1-A0)*t,r);return`<path d="M${a[0]},${a[1]} A${r},${r} 0 ${(t-f)*(A1-A0)>180?1:0} 1 ${b[0]},${b[1]}" fill="none" stroke="${c}" stroke-width="${w}"/>`};
+ h+=arc(0,1,R,'rgba(245,245,245,.14)',3)+arc(8/9,1,R,'#F3B6C8',5);
+ for(let i=0;i<=36;i++){const f=i/36,a=A0+(A1-A0)*f,m=i%4==0,p=pt(a,R-(m?14:7)),q=pt(a,R-2);h+=`<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${f>=8/9?'#F3B6C8':'#ddd'}" stroke-width="${m?2:1}"/>`;if(m){const T=pt(a,R-26);h+=`<text x="${T[0]}" y="${T[1]+4}" fill="${f>=8/9?'#F3B6C8':'#eee'}" font-size="11" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-style="italic" font-weight="800" text-anchor="middle">${i/4}</text>`}}
+ h+=`<g id="somN"><line x1="0" y1="0" x2="${R-10}" y2="0" stroke="#F3B6C8" stroke-width="3" stroke-linecap="round"/></g><circle r="8" fill="#171717" stroke="#F3B6C8" stroke-width="2"/>`;
+ S.innerHTML=h;const ndl=$('#somN');
+ /* curva de giro e turbo lida do áudio: [segundo do trecho, rpm, turbo]; flutter = janelas logo após cada alívio */
+ const K=[[0,2800,.2],[.5,4600,.4],[1,6200,.6],[1.4,7800,.9],[1.6,6500,.8],[2,4500,.5],[2.8,2500,.1],[3,3200,.15],[3.4,8300,1],[3.6,6500,.85],[4.4,4000,.5],[5.4,2300,.1],[5.6,3300,.15],[6.3,8500,1],[6.5,6500,.9],[7.2,3500,.45],[8.2,2200,.1]];
+ const FW=[[1.5,2.4],[3.5,4.4],[6.4,7.3]];
+ const at=t=>{let i=1;while(i<K.length-1&&K[i][0]<t)i++;const a=K[i-1],b=K[i],f=Math.max(0,Math.min(1,(t-a[0])/(b[0]-a[0])));return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f]};
+ const au=new Audio('som/motor.mp3');au.preload='auto';
+ const vol=$('#somVol'),vo=$('#somVo'),vi=$('#somVi');
+ const setV=()=>{const v=vol.value/100;au.volume=v;vo.textContent=vol.value+'%';vi.textContent=v===0?'🔇':v<.5?'🔉':'🔊'};
+ vol.addEventListener('input',setV);setV();
+ let raf=0;
+ const draw=(r,b)=>{ndl.setAttribute('transform',`rotate(${A0+(A1-A0)*Math.max(0,Math.min(1,r/9000))})`);rpmE.textContent=Math.round(r/10)*10;bst.style.transform=`scaleX(${b})`};
+ const idle=()=>{cancelAnimationFrame(raf);raf=0;btn.setAttribute('aria-pressed','false');btT.textContent='Ouvir o motor';fl.classList.remove('on');G2.classList.remove('fl');draw(0,0)};
+ const tick=()=>{const t=au.currentTime,[r,b]=at(t),f=FW.some(w=>t>=w[0]&&t<=w[1]);draw(r,b);fl.classList.toggle('on',f);G2.classList.toggle('fl',f);raf=requestAnimationFrame(tick)};
+ const stop=()=>{au.pause();au.currentTime=0;idle()};
+ draw(0,0);
+ btn.addEventListener('click',()=>{
+  if(!au.paused){stop();return}
+  au.currentTime=0;const p=au.play();if(p)p.catch(idle);
+  btn.setAttribute('aria-pressed','true');btT.textContent='Parar';cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)});
+ au.addEventListener('ended',idle);
+ new IntersectionObserver(e=>{if(!e[0].isIntersecting&&!au.paused)stop()}).observe(sec);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused)stop()});
+})();
+
+/* ---- atmosfera ---- */
+const scenes=[
+ ['Pôr do sol','cenas/poente.webp','Luz dourada de fim de tarde, com a porta aberta e pétalas no ar.','O R34 GT-T Sakura ao pôr do sol, com a porta do motorista aberta','50% 55%'],
+ ['Estrada à noite','cenas/noite.webp','Serra à noite, postes de luz e a lataria branca refletindo o asfalto molhado.','O R34 em drift numa estrada de serra à noite','50% 60%'],
+ ['Túnel','cenas/tunel.webp','Luz laranja de túnel e traseira com as quatro lanternas acesas.','O R34 saindo de um túnel iluminado de laranja','50% 55%'],
+ ['Lanternas','cenas/lanternas.webp','Lanternas vermelhas e fumaça dos pneus sob a luz do poste.','Traseira do R34 com lanternas vermelhas e fumaça dos pneus','50% 60%'],
+ ['Cerejeiras','cenas/cerejeiras.webp','Flores de cerejeira e o nome em katakana na porta, de perto.','Detalhe da porta do R34 com cerejeiras e o nome em katakana','50% 75%']];
+const scn=$('#scn'),atBg=$('#atBg'),scnN=$('#scnN');
+atBg.innerHTML=scenes.map((s,i)=>`<img src="${s[1]}" alt="${s[3]}" style="object-position:${s[4]}">`).join('');
+const atIm=[...atBg.children];
+scn.innerHTML=scenes.map((s,i)=>`<button type="button" aria-pressed="${!i}" data-i="${i}">${s[0]}</button>`).join('');
+const setS=i=>{atIm.forEach((m,j)=>m.classList.toggle('on',j===i));scnN.textContent=scenes[i][2];scn.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))};
+scn.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setS(+b.dataset.i)});setS(0);
+
+/* ---- 360° ---- */
+const angs=[['a-frente.webp','Frente','De frente: faróis afiados e a grade do R34.'],['a-34frente.webp','3/4 dianteiro','Capô em carbono, rodas brancas e o nome na porta.'],['a-perfil.webp','Perfil','A linha inteira do cupê, das cerejeiras ao para-choque.'],['a-34tras.webp','3/4 traseiro','Aerofólio em carbono e as flores subindo pela lateral.'],['a-traseira.webp','Traseira','Os quatro círculos e o aerofólio alto.'],['a-34tras2.webp','3/4 traseiro direito','O outro lado do projeto.']];
+const grS=$('#grS'),grR=$('#grR'),grA=$('#grA'),grT=$('#grT');let gI=1;
+grS.insertAdjacentHTML('beforeend',angs.map((a,i)=>`<img src="${a[0]}" alt="R34 GT-T Sakura, ${a[1]}" loading="lazy">`).join(''));
+grR.innerHTML=angs.map((a,i)=>`<span data-i="${i}" role="button" tabindex="0">${a[1]}</span>`).join('');
+const gims=[...grS.querySelectorAll('img')],gsp=[...grR.children];
+const setG=i=>{gI=(i+angs.length)%angs.length;gims.forEach((m,k)=>m.classList.toggle('on',k===gI));gsp.forEach((m,k)=>m.classList.toggle('on',k===gI));grA.textContent=String(gI+1).padStart(2,'0');grT.textContent=angs[gI][2]};
+setG(1);
+$('#grP').onclick=()=>setG(gI-1);$('#grN').onclick=()=>setG(gI+1);
+grR.addEventListener('click',e=>{const t=e.target.closest('span');if(t)setG(+t.dataset.i)});
+grR.addEventListener('keydown',e=>{const t=e.target.closest('span');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();setG(+t.dataset.i)}});
+grS.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();setG(gI+1)}if(e.key==='ArrowLeft'){e.preventDefault();setG(gI-1)}});
+let gx=null,g0=0;
+grS.addEventListener('pointerdown',e=>{gx=e.clientX;g0=gI;grS.setPointerCapture(e.pointerId)});
+grS.addEventListener('pointermove',e=>{if(gx===null)return;const step=Math.max(50,grS.clientWidth/9),d=Math.round((gx-e.clientX)/step);setG(g0+d)});
+const gEnd=()=>{gx=null};grS.addEventListener('pointerup',gEnd);grS.addEventListener('pointercancel',gEnd);
+
+/* ---- anatomia ---- */
+const parts=[
+ [24,12,'Aerofólio','Aerofólio alto em fibra de carbono, com suportes próprios sobre a tampa traseira.'],
+ [11,34,'Traseira e lanternas','Para-choque, tampa e as quatro lanternas redondas do Skyline.'],
+ [15,52,'Escapamento','Saída única pela traseira, como no blueprint.'],
+ [26,52,'Suspensão traseira','Amortecedores coilover reguláveis, com mola vermelha.'],
+ [25,40,'Sakura','A adesivagem de cerejeiras na lateral traseira.'],
+ [17,68,'Rodas','Rodas brancas de seis raios em todos os cantos.'],
+ [44,82,'Porta com o nome','ガベペイシェ, Gabepeixe em katakana, na porta do motorista.'],
+ [48,36,'Bancos e santo antônio','Bancos concha e gaiola de proteção no habitáculo.'],
+ [60,40,'Painel e volante','O painel do R34, com o volante e os instrumentos.'],
+ [72,48,'Motor RB25DET','2.5 litros, seis cilindros em linha, turbo. 280 cv e tração traseira.'],
+ [83,58,'Intercooler','Resfria o ar comprimido pelo turbo antes de entrar no motor.'],
+ [61,80,'Freios dianteiros','Discos ventilados com pinças vermelhas.']];
+const anI=$('#anI');let aI=0;
+anI.insertAdjacentHTML('beforeend',parts.map((p,i)=>`<button class="hs" type="button" style="left:${p[0]}%;top:${p[1]}%" data-i="${i}" aria-label="${i+1}. ${p[2]}">${i+1}</button>`).join(''));
+const hss=[...anI.querySelectorAll('.hs')];
+const setA=i=>{aI=(i+parts.length)%parts.length;const p=parts[aI];$('#anN').textContent=String(aI+1).padStart(2,'0');$('#anT').textContent=p[2];$('#anD').textContent=p[3];hss.forEach((h,k)=>h.classList.toggle('on',k===aI))};
+setA(9);
+anI.addEventListener('click',e=>{const h=e.target.closest('.hs');if(h)setA(+h.dataset.i)});
+$('#anP').onclick=()=>setA(aI-1);$('#anX').onclick=()=>setA(aI+1);
+
+/* ---- blueprint zoom ---- */
+const fcB=$('#fcB'),fcI=fcB.querySelector('img');
+fcB.addEventListener('click',e=>{const r=fcB.getBoundingClientRect();fcI.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`;fcB.classList.toggle('z')});
+fcB.addEventListener('pointermove',e=>{if(!fcB.classList.contains('z'))return;const r=fcB.getBoundingClientRect();fcI.style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`});
+
+/* ---- menu ---- */
+const mb=$('#mb'),mm=$('#mm');
+const tog=o=>{body.classList.toggle('menu',o);mb.setAttribute('aria-expanded',o);mm.setAttribute('aria-hidden',!o);mb.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')};
+mb.onclick=()=>tog(!body.classList.contains('menu'));
+mm.addEventListener('click',e=>{if(e.target.closest('a'))tog(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')tog(false)});
+
+/* ---- hero: três cenas em vídeo mudo, com crossfade (decodificação por hardware, sem canvas) ---- */
+(()=>{
+ const sec=$('#top'),vs=$$('#top video'),sc=$$('#top .sc i'),NC=navigator.connection||{};
+ /* economia de dados: fica só o poster. Com movimento reduzido o vídeo continua (mudo), e o botão de pausa fica à mão */
+ if(NC.saveData||!vs.length){vs.forEach(v=>v.remove());$('#top .sc').hidden=true;$('.pp').hidden=true;return}
+ const small=matchMedia('(max-width:760px)').matches,FADE=.8,N=3;
+ const src=i=>`hero/c${i%N+1}${small?'-m':''}.mp4`;
+ let si=0,ai=0,vis=true,tab=!document.hidden,busy=false,user=false;
+ const prep=(v,i)=>{v.muted=true;v.preload='auto';v.src=src(i);v.load()};
+ const mark=()=>{const k=si%N;sc.forEach((s,j)=>{s.classList.toggle('done',j<k);s.classList.remove('on')});void sec.offsetWidth;sc[k].classList.add('on')};
+ const dur=v=>{const d=(v.duration||8)-FADE;sc[si%N].style.setProperty('--d',d.toFixed(2)+'s')};
+ const go=()=>{
+  if(busy)return;busy=true;
+  const old=vs[ai],nu=vs[1-ai];
+  nu.currentTime=0;const p=nu.play();if(p)p.catch(()=>{});
+  nu.classList.add('on');old.classList.remove('on');
+  si++;mark();dur(nu);
+  setTimeout(()=>{old.pause();ai=1-ai;prep(old,si+1);busy=false},FADE*1000+120)};
+ vs.forEach(v=>v.addEventListener('timeupdate',()=>{if(v===vs[ai]&&!busy&&v.duration&&v.duration-v.currentTime<=FADE+.15)go()}));
+ vs.forEach(v=>v.addEventListener('ended',()=>{if(v===vs[ai])go()}));
+ const sync=()=>{const run=vis&&tab&&!user;vs.forEach(v=>{if(!v.classList.contains('on'))return;if(run){const p=v.play();if(p)p.catch(()=>{})}else v.pause()})};
+ const pp=$('.pp');
+ pp.addEventListener('click',()=>{user=!user;pp.setAttribute('aria-pressed',user);pp.setAttribute('aria-label',user?'Reproduzir vídeo':'Pausar vídeo');pp.textContent=user?'▶':'❚❚';sec.classList.toggle('paused',user);sync()});
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;document.body.classList.toggle('hero-off',!vis);sync()}).observe(sec);
+ document.addEventListener('visibilitychange',()=>{tab=!document.hidden;sync()});
+ /* primeira cena: entra com fade por cima do poster assim que começa a tocar */
+ const v0=vs[0];prep(v0,0);prep(vs[1],1);
+ v0.addEventListener('playing',()=>{v0.classList.add('on');mark();dur(v0)},{once:true});
+ const p=v0.play();if(p)p.catch(()=>{});
+ v0.addEventListener('canplay',()=>{if(v0.paused&&vis&&tab){const q=v0.play();if(q)q.catch(()=>{})}},{once:true});
+})();
+
+/* ---- estado da rolagem ---- */
+const secs=[$('#top'),...$$('[data-dot]')],nA=$$('#nl a'),nav=$('nav.top'),bar=$('#bar');
+const onScroll=()=>{
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ bar.style.transform=`scaleX(${h>0?y/h:0})`;nav.classList.toggle('solid',y>60);
+ let a=0;secs.forEach((s,k)=>{if(s.getBoundingClientRect().top<innerHeight*.45)a=k});
+ const id=secs[a].id;nA.forEach(n=>n.classList.toggle('on',n.getAttribute('href')==='#'+id||(id==='top'&&y>innerHeight*.5&&n.getAttribute('href')==='#maq')));
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---- pétalas ---- */
+const P=[];
+$$('canvas.pt').forEach(c=>{
+ const ctx=c.getContext('2d'),n=+c.dataset.n;let w=0,h=0,dpr=Math.min(devicePixelRatio||1,2),on=false,ps=[];
+ const size=()=>{w=c.clientWidth;h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)};
+ const mk=init=>({x:Math.random()*w,y:init?Math.random()*h:-20,r:4+Math.random()*7,vy:.35+Math.random()*.7,vx:.2+Math.random()*.6,a:Math.random()*6.28,va:(Math.random()-.5)*.03,sw:Math.random()*6.28,o:.35+Math.random()*.5,c:Math.random()<.5?'243,182,200':'233,160,184'});
+ const ro=new ResizeObserver(()=>{size();if(!ps.length)ps=Array.from({length:n},()=>mk(true))});ro.observe(c);
+ const vo=new IntersectionObserver(es=>{on=es[0].isIntersecting});vo.observe(c);
+ const draw=()=>{ctx.clearRect(0,0,w,h);ps.forEach(p=>{ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.scale(1,.55+.45*Math.sin(p.sw));ctx.fillStyle=`rgba(${p.c},${p.o})`;ctx.beginPath();ctx.moveTo(0,-p.r);ctx.bezierCurveTo(p.r*.9,-p.r*.6,p.r*.7,p.r*.7,0,p.r);ctx.bezierCurveTo(-p.r*.7,p.r*.7,-p.r*.9,-p.r*.6,0,-p.r);ctx.fill();ctx.restore()})};
+ const step=()=>{if(on&&!c.closest('.paused')){ps.forEach((p,i)=>{p.y+=p.vy;p.x+=p.vx+Math.sin(p.sw)*.4;p.sw+=.02;p.a+=p.va;if(p.y>h+20||p.x>w+20)ps[i]=Object.assign(mk(false),{x:Math.random()*w*.8-w*.1})});draw()}};
+ P.push({step,draw});
+});
+{const loop=()=>{P.forEach(p=>p.step());requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+
+$('#up').onclick=()=>goTo(0);
+
+/* ---- GSAP ---- */
+const G=window.gsap,ST=window.ScrollTrigger;
+if(G&&ST&&!RM){
+ G.registerPlugin(ST);
+ if(window.Lenis&&!matchMedia('(pointer:coarse)').matches){lenis=new Lenis({lerp:.09});lenis.on('scroll',ST.update);G.ticker.add(t=>lenis.raf(t*1000));G.ticker.lagSmoothing(0)}
+ G.from('.hero .hx',{y:30,opacity:0,duration:1.3,stagger:.1,ease:'expo.out',delay:.3});
+ G.from('nav.top',{opacity:0,duration:1.2,delay:.8});
+ $$('.rv').forEach(el=>G.to(el,{opacity:1,y:0,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
+ $$('.px').forEach(im=>G.fromTo(im,{scale:1.18,yPercent:-6},{scale:1.04,yPercent:6,ease:'none',scrollTrigger:{trigger:im.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
+ G.fromTo('#atBg',{scale:1.2},{scale:1,ease:'none',scrollTrigger:{trigger:'#atmosfera',start:'top bottom',end:'bottom top',scrub:true}});
+ G.fromTo('#cmp',{clipPath:'inset(8% 8% 8% 8% round 6px)'},{clipPath:'inset(0% 0% 0% 0% round 6px)',ease:'none',scrollTrigger:{trigger:'#cmp',start:'top 95%',end:'top 45%',scrub:true}});
+ G.to('#full .bg',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#full',start:'top bottom',end:'bottom top',scrub:true}});
+ const ft=G.timeline({scrollTrigger:{trigger:'#full',start:'top 70%',end:'center center',scrub:1}});
+ ft.fromTo('#veil',{clipPath:'inset(0% 0% 0% 0%)'},{clipPath:'inset(50% 0% 50% 0%)',ease:'power2.inOut'}).from('#full .fw',{y:60,opacity:0,stagger:.15},.3);
+ G.fromTo('#final .bg img',{scale:1.15},{scale:1,ease:'none',scrollTrigger:{trigger:'#final',start:'top bottom',end:'bottom bottom',scrub:true}});
+}else{$$('.rv').forEach(e=>{e.style.opacity=1;e.style.transform='none'});const v=$('#veil');if(v)v.style.display='none'}
+
+/* links internos com Lenis */
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t&&lenis){e.preventDefault();goTo(a.getAttribute('href')==='#top'?0:t)}}));
+}
+</script>
+</body>
+</html>
